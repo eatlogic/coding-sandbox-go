@@ -2,8 +2,7 @@
 FROM golang:1.26 AS go
 
 # Stage 2: Base on the Kubernetes Agent Sandbox runtime image
-# Replace the tag with your specific release or locally built runtime image
-FROM registry.k8s.io/agent-sandbox/python-runtime-sandbox:latest
+FROM registry.k8s.io/agent-sandbox/python-runtime-sandbox:v1.0.12
 
 USER root
 
